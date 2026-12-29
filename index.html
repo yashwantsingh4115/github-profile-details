@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GitHub Profile Details</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>GitHub Profile Details</h1>
+
+    <form id="search-form">
+      <label for="username">GitHub username</label>
+      <div class="row">
+        <input type="text" id="username" placeholder="octocat" autocomplete="off">
+        <button type="submit" id="search-button">Search</button>
+      </div>
+    </form>
+
+    <p id="message" role="status"></p>
+
+    <section id="profile" hidden>
+      <img id="avatar" alt="">
+      <h2 id="name"></h2>
+      <a id="link" target="_blank" rel="noopener"></a>
+      <dl>
+        <div>
+          <dt>Public repos</dt>
+          <dd id="repos"></dd>
+        </div>
+        <div>
+          <dt>Followers</dt>
+          <dd id="followers"></dd>
+        </div>
+      </dl>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

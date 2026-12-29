@@ -1,4 +1,4 @@
-# GitHub Profile Details
+# GitHub Profile Viewer
 
 A Node.js CLI and a simple web app that show the public profile details of a GitHub user.
 
@@ -25,6 +25,11 @@ Followers: 20000
 ## Web app
 
 Open `index.html` in a browser, type a username and click Search. It calls the GitHub API directly, so no server is needed.
+
+- Profile with bio, location, join date, followers and following
+- Five recently updated repositories
+- Shareable link such as `?user=octocat`
+- Dark mode based on system settings
 
 ## Errors
 

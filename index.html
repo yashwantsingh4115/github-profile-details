@@ -3,12 +3,15 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>GitHub Profile Details</title>
+  <title>GitHub Profile Viewer</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <main>
-    <h1>GitHub Profile Details</h1>
+    <header>
+      <img src="github-logo.svg" alt="GitHub logo" width="40" height="40" onerror="this.remove()">
+      <h1>GitHub Profile Viewer</h1>
+    </header>
 
     <form id="search-form">
       <label for="username">GitHub username</label>
@@ -24,6 +27,9 @@
       <img id="avatar" alt="">
       <h2 id="name"></h2>
       <a id="link" target="_blank" rel="noopener"></a>
+      <p id="bio"></p>
+      <p id="location"></p>
+      <p id="joined"></p>
       <dl>
         <div>
           <dt>Public repos</dt>
@@ -33,7 +39,14 @@
           <dt>Followers</dt>
           <dd id="followers"></dd>
         </div>
+        <div>
+          <dt>Following</dt>
+          <dd id="following"></dd>
+        </div>
       </dl>
+      <button type="button" id="copy-button">Copy profile link</button>
+      <h3>Recently updated repositories</h3>
+      <ul id="repo-list"></ul>
     </section>
   </main>
 
